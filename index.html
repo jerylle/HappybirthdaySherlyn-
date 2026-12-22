@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Sherlyn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="music-btn" id="music-btn" aria-label="Play birthday song">Play Song</button>
+  
+  <audio id="birthday-audio" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg">
+    <source src="vid.mp4" type="video/mp4">
+  </audio>
+
+  <div class="viewport-wrapper" id="viewport-wrapper">
+    <div class="party-canvas" id="party-canvas">
+      <header class="bunting-header">
+        <div class="banner-row">
+          <span class="flag">H</span>
+          <span class="flag">A</span>
+          <span class="flag">P</span>
+          <span class="flag">P</span>
+          <span class="flag">Y</span>
+        </div>
+        <div class="banner-row">
+          <span class="flag">B</span>
+          <span class="flag">I</span>
+          <span class="flag">R</span>
+          <span class="flag">T</span>
+          <span class="flag">H</span>
+          <span class="flag">D</span>
+          <span class="flag">A</span>
+          <span class="flag">Y</span>
+        </div>
+        <div class="banner-row">
+          <span class="flag">S</span>
+          <span class="flag">H</span>
+          <span class="flag">E</span>
+          <span class="flag">R</span>
+          <span class="flag">L</span>
+          <span class="flag">Y</span>
+          <span class="flag">N</span>
+        </div>
+      </header>
+
+      <main class="main-stage">
+        <section class="tree-area">
+          <div class="tree">
+            <div class="star"></div>
+            <div class="tier t1"></div>
+            <div class="tier t2"></div>
+            <div class="tier t3"></div>
+            <div class="tier t4"></div>
+            <div class="garland g1"></div>
+            <div class="garland g2"></div>
+            <div class="garland g3"></div>
+            <span class="ornament red" style="top: 90px; left: 45%;"></span>
+            <span class="ornament gold" style="top: 118px; left: 56%;"></span>
+            <span class="ornament red" style="top: 165px; left: 37%;"></span>
+            <span class="ornament gold" style="top: 188px; left: 61%;"></span>
+            <span class="ornament red" style="top: 245px; left: 48%;"></span>
+            <span class="ornament gold" style="top: 268px; left: 31%;"></span>
+            <span class="ornament red" style="top: 288px; left: 66%;"></span>
+            <span class="ornament gold" style="top: 345px; left: 40%;"></span>
+            <span class="ornament red" style="top: 360px; left: 58%;"></span>
+            <span class="bulb" style="top: 74px; left: 50%;"></span>
+            <span class="bulb" style="top: 144px; left: 48%;"></span>
+            <span class="bulb" style="top: 210px; left: 42%;"></span>
+            <span class="bulb" style="top: 230px; left: 58%;"></span>
+            <span class="bulb" style="top: 315px; left: 35%;"></span>
+            <span class="bulb" style="top: 325px; left: 62%;"></span>
+            <div class="trunk"></div>
+          </div>
+
+          <div class="tree-gifts-cluster">
+            <div class="real-gift" onclick="this.classList.toggle('open')">
+              <div class="gift-surprise books-stack" aria-hidden="true">
+                <div class="book b-red"><span class="bookmark"></span></div>
+                <div class="book b-dark"></div>
+                <div class="book b-orange"></div>
+                <div class="book b-green"></div>
+              </div>
+              <div class="real-lid"><div class="satin-bow"></div></div>
+              <div class="real-body"></div>
+            </div>
+
+            <div class="real-gift" onclick="this.classList.toggle('open')">
+              <div class="gift-surprise daisy-bouquet" aria-hidden="true">
+                <div class="paper-wrap-back"></div>
+                <div class="daisies-cluster">
+                  <span class="daisy d1"></span>
+                  <span class="daisy d2"></span>
+                  <span class="daisy d3"></span>
+                  <span class="daisy d4"></span>
+                  <span class="daisy d5"></span>
+                  <span class="daisy d6"></span>
+                  <span class="daisy d7"></span>
+                </div>
+                <div class="paper-wrap-front"></div>
+                <div class="bouquet-ribbon"></div>
+              </div>
+              <div class="real-lid"><div class="satin-bow"></div></div>
+              <div class="real-body"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-scene">
+          <div class="tabletop-items">
+            <div class="table-props" aria-hidden="true">
+              <div class="yarn-ball"></div>
+              <div class="jar-candle">
+                <div class="jar-lid"></div>
+                <div class="jar-wax"></div>
+              </div>
+            </div>
+
+            <div class="cake-area">
+              <div class="choco-cake-wrapper" id="cake-wrapper" title="Click candle to blow out!">
+                <div class="candle" id="candle">
+                  <div class="flame" id="flame"></div>
+                  <div class="smoke" id="smoke"></div>
+                </div>
+                <div class="cake-toppings" aria-hidden="true">
+                  <div class="pocky p-1"></div>
+                  <div class="pocky p-2"></div>
+                  <div class="pocky p-3"></div>
+                  <div class="pocky p-4"></div>
+                  <div class="choco-shard"></div>
+                  <div class="choco-bar"></div>
+                  <div class="oreo"><span>OREO</span></div>
+                  <div class="frosting-swirl sw-1"></div>
+                  <div class="frosting-swirl sw-2"></div>
+                  <div class="gold-sphere gs-top"></div>
+                  <div class="white-pearl wp-top"></div>
+                </div>
+                <div class="choco-cake-body">
+                  <div class="ombre-stripes"></div>
+                  <span class="sprinkle-dot" style="top: 15px; left: 22px;"></span>
+                  <span class="sprinkle-dot" style="top: 28px; left: 114px;"></span>
+                  <span class="sprinkle-dot" style="top: 42px; left: 38px;"></span>
+                  <span class="sprinkle-dot" style="top: 56px; left: 102px;"></span>
+                  <span class="sprinkle-dot" style="top: 72px; left: 70px;"></span>
+                </div>
+                <div class="choco-bear" aria-hidden="true">
+                  <div class="bear-ear ear-l"></div>
+                  <div class="bear-ear ear-r"></div>
+                  <div class="bear-head">
+                    <span class="bear-eye eye-l"></span>
+                    <span class="bear-eye eye-r"></span>
+                    <span class="bear-snout"></span>
+                  </div>
+                  <div class="bear-body">
+                    <span class="bear-heart">♥</span>
+                  </div>
+                  <div class="bear-foot foot-l"></div>
+                  <div class="bear-foot foot-r"></div>
+                </div>
+                <div class="mini-choco-base" aria-hidden="true"></div>
+                <div class="gold-sphere gs-base" aria-hidden="true"></div>
+                <div class="marble-board"></div>
+              </div>
+            </div>
+
+            <div class="small-letter-area">
+              <div class="mini-envelope" id="envelope">
+                <div class="mini-flap"></div>
+                <div class="mini-letter" id="draggable-letter">
+                  <div class="letter-pull-tab" aria-hidden="true"></div>
+                  <div class="mini-letter-text">
+                    <h3>To: sherlyn,</h3>
+                    <p>Happy birthday, Ate sherlyn! I hope you enjoy your birthday today! :&gt;</p>
+                    <span class="letter-end">From, Mica</span>
+                  </div>
+                </div>
+                <div class="mini-envelope-front"></div>
+                <button class="mini-heart-btn" id="heart-btn" aria-label="Open or close letter">
+                  <span class="mini-heart"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="dessert-stand" aria-hidden="true">
+              <div class="stand-handle"></div>
+              <div class="stand-tier st-1">
+                <span class="treat macaron"></span>
+                <span class="treat macaron"></span>
+              </div>
+              <div class="stand-pole"></div>
+              <div class="stand-tier st-2">
+                <span class="treat cupcake"></span>
+                <span class="treat macaron"></span>
+                <span class="treat cupcake"></span>
+              </div>
+              <div class="stand-pole"></div>
+              <div class="stand-tier st-3">
+                <span class="treat cupcake"></span>
+                <span class="treat cupcake"></span>
+                <span class="treat macaron"></span>
+                <span class="treat cupcake"></span>
+              </div>
+              <div class="stand-foot"></div>
+            </div>
+          </div>
+
+          <div class="party-table">
+            <div class="table-overhang"></div>
+            <div class="table-drape"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
